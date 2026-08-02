@@ -2,15 +2,18 @@
 
 <div align="center">
 
-![Sanyog Rubber](https://img.shields.io/badge/Industry-Automotive%20%26%20Industrial%20Rubber-orange?style=for-the-badge&logo=industry&logoColor=white)
+![Sanyog Rubber](https://img.shields.io/badge/Industry-Automotive%20%26%20Industrial%20Rubber-orange?style=for-the-badge&logoColor=white)
+![Netlify](https://img.shields.io/badge/Deployed%20on-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)
 ![Year](https://img.shields.io/badge/Established-2024-blue?style=for-the-badge)
-![Made With](https://img.shields.io/badge/Made%20With-Three.js%20%7C%20HTML5%20%7C%20CSS3%20%7C%20JavaScript-ff6b00?style=for-the-badge)
+![Made With](https://img.shields.io/badge/Made%20With-Three.js%20%7C%20HTML5%20%7C%20CSS3%20%7C%20JS-ff6b00?style=for-the-badge)
 
 **A premium 3D-animated corporate website for Sanyog Rubber Moulding Pvt. Ltd.**  
 *High-precision industrial and automotive rubber component manufacturer, Pune, India.*
 
-[🌐 Live Demo](#) · [📞 Contact](#contact) · [📦 Products](#products)
+### 🌐 [sanyogrubber.netlify.app](https://sanyogrubber.netlify.app/)
+
+[🚀 Live Site](https://sanyogrubber.netlify.app/) · [📦 Products](https://sanyogrubber.netlify.app/#products) · [📞 Contact](https://sanyogrubber.netlify.app/#contact)
 
 </div>
 
@@ -42,6 +45,9 @@ Frontend
 ├── JavaScript (ES6+)  — Vanilla JS for all interactivity
 └── Three.js r158      — WebGL 3D scenes (Hero, Products, Process)
 
+Hosting & Deployment
+└── Netlify            — Continuous deployment from GitHub (main branch)
+
 Fonts & Icons
 ├── Google Fonts       — Poppins (headings) + Inter (body)
 └── Font Awesome 6     — UI icons throughout
@@ -63,7 +69,7 @@ SANYOG-RUBBER/
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Local Development
 
 ### Option 1 — Direct Open
 Simply open `index.html` in any modern browser (Chrome, Edge, Firefox).
@@ -85,6 +91,22 @@ python -m http.server 8080
 ```
 
 Using **VS Code**: Install the *Live Server* extension and click **Go Live**.
+
+---
+
+## ☁️ Deployment
+
+This project is deployed on **Netlify** with continuous deployment from the `main` branch.
+
+| Property | Value |
+|----------|-------|
+| **Live URL** | [https://sanyogrubber.netlify.app/](https://sanyogrubber.netlify.app/) |
+| **Platform** | Netlify |
+| **Branch** | `main` |
+| **Build** | Static (no build step required) |
+| **Auto-deploy** | ✅ On every push to `main` |
+
+> Any `git push` to the `main` branch automatically triggers a new Netlify deployment.
 
 ---
 
@@ -132,6 +154,7 @@ Using **VS Code**: Install the *Live Server* extension and click **Go Live**.
 
 | Channel | Details |
 |---------|---------|
+| 🌐 Website | [sanyogrubber.netlify.app](https://sanyogrubber.netlify.app/) |
 | 📧 Email | procurement@sanyogrubber.com |
 | 📞 Phone | +91 98765-43210 |
 | 📍 Address | Sector 2, Industrial Development Area, Pune, Maharashtra – 411026 |
@@ -146,5 +169,5 @@ Website design and code by **[mystzoro](https://github.com/mystzoro)**.
 ---
 
 <div align="center">
-  <sub>Built with ❤️ for industrial excellence</sub>
+  <sub>Built with ❤️ for industrial excellence &nbsp;|&nbsp; Live at <a href="https://sanyogrubber.netlify.app/">sanyogrubber.netlify.app</a></sub>
 </div>
